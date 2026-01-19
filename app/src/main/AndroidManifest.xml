@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/warkopin_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/warkopin_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WarkopInKasir"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name="com.komputerkit.warkopinkasir.OnBoardingActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.LoginActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.DashboardActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.PesananTuntasActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.PesananTuntasDetailActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.PesananBelumActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.PesananBelumDetailActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.HistoryTuntasActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.HistoryTuntasDetailActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.HistoryBelumActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.HistoryBelumDetailActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.MenuActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.DetailMenuActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.CartActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.DashboardAdminActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.KategoriActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.MenuAdminActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.AddStokActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.TambahMenuAdminActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.UpdateMenuAdminActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.DetailMenuAdminActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.KasirActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.TambahKasirActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.IncomeActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.IncomeDetailActivity" />
+        <activity android:name="com.komputerkit.warkopinkasir.UserActivity" />
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>
